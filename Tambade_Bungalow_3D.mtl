@@ -1,0 +1,71 @@
+newmtl wall_external
+Kd 0.9373 0.9020 0.8392
+d 1
+
+newmtl wall_internal
+Kd 0.9686 0.9529 0.9176
+d 1
+
+newmtl plinth
+Kd 0.6627 0.6000 0.5412
+d 1
+
+newmtl slab
+Kd 0.8510 0.8235 0.7765
+d 1
+
+newmtl floor_tile
+Kd 0.8039 0.7177 0.6039
+d 1
+
+newmtl wet_floor
+Kd 0.6235 0.7059 0.7216
+d 1
+
+newmtl terrace_tile
+Kd 0.7255 0.4118 0.2941
+d 1
+
+newmtl steps_stone
+Kd 0.4275 0.4000 0.3765
+d 1
+
+newmtl roof
+Kd 0.5490 0.2471 0.1765
+d 1
+
+newmtl fascia_band
+Kd 0.4784 0.2902 0.2078
+d 1
+
+newmtl door_wood
+Kd 0.4784 0.3059 0.1647
+d 1
+
+newmtl frame_dark
+Kd 0.1804 0.1686 0.1608
+d 1
+
+newmtl glass
+Kd 0.5608 0.7647 0.8392
+d 0.42
+
+newmtl railing_glass
+Kd 0.4353 0.7255 0.7686
+d 0.35
+
+newmtl compound_wall
+Kd 0.7882 0.7255 0.6392
+d 1
+
+newmtl paving
+Kd 0.7020 0.6745 0.6353
+d 1
+
+newmtl road
+Kd 0.3569 0.3647 0.3765
+d 1
+
+newmtl ground
+Kd 0.5765 0.6275 0.4353
+d 1
